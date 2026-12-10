@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis — Voice & SSH Coding Agent",
+  "description": "Always-on voice assistant that converses in real time while executing local and remote SSH coding agent tasks in the background.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
